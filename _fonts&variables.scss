@@ -1,0 +1,89 @@
+@font-face {
+  font-family: "DMSans";
+  src: url(../fonts/DMSans-Bold.woff2);
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url(../fonts/DMSans-ExtraBold.woff2);
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url(../fonts/DMSans-ExtraLight.woff2);
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url(../fonts/DMSans-Light.woff2);
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url(../fonts/DMSans-Regular.woff2);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url(../fonts/DMSans-SemiBold.woff2);
+  font-weight: 600;
+}
+
+
+@font-face {
+  font-family: "Quicksand";
+  src: url(../fonts/Quicksand-Bold.woff2);
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Quicksand";
+  src: url(../fonts/Quicksand-Light.woff2);
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Quicksand";
+  src: url(../fonts/Quicksand-Medium.woff2);
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Quicksand";
+  src: url(../fonts/Quicksand-Regular.woff2);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Quicksand";
+  src: url(../fonts/Quicksand-SemiBold.woff2);
+  font-weight: 600;
+}
+
+//Fonts
+$font-dmsans: "DMSans";
+$font-quicksand: "Quicksand";
+
+//Breakpoints
+$grid-breakpoints:("xs": 420px,
+  "s":560px,
+  "m": 768px,
+  "l": 1024px,
+  "xl": 1200px);
+
+//Colors
+$color-yellow: #fff0b8;
+$color-pink: #FFB6C1;
+$color-green: #B4E7CE;
+$color-peach: #FFDAB9;
+$color-purple: #C5B4E3;
+$color-orange: #FFE5B4;
+$color-black: #121212;
+$color-white: #f5f5f5;
+$color-red: #A43445;
+
